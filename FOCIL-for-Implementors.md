@@ -1,5 +1,3 @@
-# FOCIL for Implementors
-
 This page contains essential links for developing FOCIL and will be continually kept up-to-date.
 
 ## EIP and Related Resources
