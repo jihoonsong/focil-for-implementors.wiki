@@ -34,7 +34,7 @@ This page contains essential links for developing FOCIL and will be continually 
 
 * [#16 - July 29th, 2025](https://github.com/ethereum/pm/issues/1646)
 * [#15 - July 15th, 2025](https://github.com/ethereum/pm/issues/1622)
-* [#14 - July 1th, 2025](https://github.com/ethereum/pm/issues/1600)
+* [#14 - July 1st, 2025](https://github.com/ethereum/pm/issues/1600)
 * [#13 - June 17th, 2025](https://github.com/ethereum/pm/issues/1576)
 * [#12 - June 3rd, 2025](https://github.com/ethereum/pm/issues/1564)
 * [#11 - May 20th, 2025](https://github.com/ethereum/pm/issues/1551)
