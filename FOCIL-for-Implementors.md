@@ -12,6 +12,11 @@ This page contains essential links for developing FOCIL and will be continually 
 * [Execution Specification](https://github.com/ethereum/execution-specs/pull/1349)
 * [Execution APIs](https://github.com/ethereum/execution-apis/pull/609)
 
+## How to Implement FOCIL
+
+* [How to Implement FOCIL in the EL](https://hackmd.io/@jihoonsong/BJpcaudvex)
+* [How to Implement FOCIL in the CL](https://hackmd.io/@jihoonsong/rJX-fxADxl)
+
 ## Client Implementations
 
 ### Local Devnets
@@ -32,6 +37,7 @@ This page contains essential links for developing FOCIL and will be continually 
 
 ## Breakouts
 
+* [#17 - August 12th, 2025](https://github.com/ethereum/pm/issues/1676)
 * [#16 - July 29th, 2025](https://github.com/ethereum/pm/issues/1646)
 * [#15 - July 15th, 2025](https://github.com/ethereum/pm/issues/1622)
 * [#14 - July 1st, 2025](https://github.com/ethereum/pm/issues/1600)
