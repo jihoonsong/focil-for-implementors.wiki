@@ -28,7 +28,7 @@ This page contains essential links for developing FOCIL and will be continually 
 * [Prysm](https://github.com/OffchainLabs/prysm/pull/14754)
 * [Lodestar](https://github.com/ChainSafe/lodestar/tree/focil)
 * [Teku](https://github.com/Consensys/teku/tree/focil)
-* [Lighthouse](https://github.com/sigp/lighthouse/tree/electra-focil)
+* [Lighthouse](https://github.com/eserilev/lighthouse/tree/electra-focil-branch)
 
 ### Execution Layer
 
