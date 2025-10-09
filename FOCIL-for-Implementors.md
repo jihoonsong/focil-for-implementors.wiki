@@ -38,6 +38,8 @@ This page contains essential links for developing FOCIL and will be continually 
 
 ## Breakouts
 
+* [#21 - October 7th, 2025](https://github.com/ethereum/pm/issues/1743)
+* [#20 - September 23rd, 2025](https://github.com/ethereum/pm/issues/1737)
 * [#19 - September 09th, 2025](https://github.com/ethereum/pm/issues/1720)
 * [#18 - August 26th, 2025](https://github.com/ethereum/pm/issues/1701)
 * [#17 - August 12th, 2025](https://github.com/ethereum/pm/issues/1676)
