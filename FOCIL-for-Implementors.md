@@ -19,8 +19,8 @@ This page contains essential links for developing FOCIL and will be continually 
 
 ## How to Implement FOCIL
 
-* [How to Implement FOCIL in the EL](https://hackmd.io/@jihoonsong/BJpcaudvex)
 * [How to Implement FOCIL in the CL](https://hackmd.io/@jihoonsong/rJX-fxADxl)
+* [How to Implement FOCIL in the EL](https://hackmd.io/@jihoonsong/BJpcaudvex)
 
 ## Client Implementations
 
