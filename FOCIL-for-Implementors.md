@@ -15,7 +15,7 @@ This page contains essential links for developing FOCIL and will be continually 
 ## Test Cases
 
 * [FOCIL Test Cases for the CL](https://github.com/ethereum/consensus-specs/blob/master/tests/checklists/eip7805.md)
-* [FOCIL Test Cases for the EL](https://github.com/ethereum/execution-spec-tests/pull/2299)
+* [FOCIL Test Cases for the EL](https://github.com/ethereum/execution-specs/pull/1709)
 
 ## How to Implement FOCIL
 
