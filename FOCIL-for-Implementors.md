@@ -9,7 +9,7 @@ This page contains essential links for developing FOCIL and will be continually 
 ## Specifications
 
 * [Consensus Specification](https://ethereum.github.io/consensus-specs/specs/_features/eip7805/beacon-chain/)
-* [Execution Specification](https://github.com/ethereum/execution-specs/pull/1349)
+* [Execution Specification](https://github.com/ethereum/execution-specs/pull/1928)
 * [Beacon APIs](https://github.com/ethereum/beacon-APIs/pull/490)
 * [Execution APIs](https://github.com/ethereum/execution-apis/pull/609)
 
