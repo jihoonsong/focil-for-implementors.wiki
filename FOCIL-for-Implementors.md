@@ -4,7 +4,6 @@ This page contains essential links for developing FOCIL and will be continually 
 
 * [EIP](https://eips.ethereum.org/EIPS/eip-7805)
 * [FOCIL Website](https://meetfocil.eth.limo/)
-* [FOCIL for Glamsterdam](https://ethereum-magicians.org/t/eip-7805-fork-choice-inclusion-lists-focil-as-a-candidate-for-glamsterdam/24342)
 
 ## Specifications
 
