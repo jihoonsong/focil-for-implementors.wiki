@@ -42,6 +42,7 @@ This page contains essential links for developing FOCIL and will be continually 
 * [Nethermind](https://github.com/NethermindEth/nethermind/tree/feature/eip-7805)
 * [Reth](https://github.com/PelleKrab/reth/tree/focil_impl)
 * [Erigon](https://github.com/erigontech/erigon/pull/17045)
+* [Besu](https://github.com/jflo/besu/pull/120)
 
 ## Breakouts
 
