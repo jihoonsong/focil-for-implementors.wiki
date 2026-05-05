@@ -26,8 +26,7 @@ This page contains essential links for developing FOCIL and will be continually 
 
 ### Local Devnets
 
-* [Kurtosis Config — Geth and Reth](https://github.com/jihoonsong/local-devnet-focil/blob/main/kurtosis/kurtosis.config.registry.interop.yaml)
-* [Kurtosis Config — Reth and Erigon](https://gist.github.com/faheelsattar/0ae716a53333b2afb4020c3f2dcf0d96)
+* [Kurtosis Config — Ethrex, Besu and Lodestar](https://github.com/jihoonsong/local-devnet-focil/blob/main/kurtosis/kurtosis.config.registry.interop.yaml)
 
 ### Consensus Layer
 
