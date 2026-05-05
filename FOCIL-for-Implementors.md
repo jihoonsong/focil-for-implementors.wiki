@@ -31,18 +31,12 @@ This page contains essential links for developing FOCIL and will be continually 
 
 ### Consensus Layer
 
-* [Prysm](https://github.com/OffchainLabs/prysm/pull/14754)
 * [Lodestar](https://github.com/ChainSafe/lodestar/tree/focil)
-* [Teku](https://github.com/Consensys/teku/tree/focil)
-* [Lighthouse](https://github.com/eserilev/lighthouse/tree/electra-focil-branch)
 
 ### Execution Layer
 
-* [Geth](https://github.com/ethereum/go-ethereum/pull/30914)
-* [Nethermind](https://github.com/NethermindEth/nethermind/tree/feature/eip-7805)
-* [Reth](https://github.com/PelleKrab/reth/tree/focil_impl)
-* [Erigon](https://github.com/erigontech/erigon/pull/17045)
 * [Besu](https://github.com/besu-eth/besu/tree/focil)
+* [Ethrex](https://github.com/lambdaclass/ethrex/tree/focil)
 
 ## Breakouts
 
