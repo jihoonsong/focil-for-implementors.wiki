@@ -31,6 +31,8 @@ This page contains essential links for developing FOCIL and will be continually 
 ### Consensus Layer
 
 * [Lodestar](https://github.com/ChainSafe/lodestar/tree/focil)
+* [Teku](https://github.com/Consensys/teku/tree/prototype/focil)
+* [Lighthouse](https://github.com/sigp/lighthouse/tree/focil)
 
 ### Execution Layer
 
