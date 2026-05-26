@@ -12,10 +12,16 @@ This page contains essential links for developing FOCIL and will be continually 
 * [Beacon APIs](https://github.com/ethereum/beacon-APIs/pull/490)
 * [Execution APIs](https://github.com/ethereum/execution-apis/pull/609)
 
-## Test Cases
+## Tests
 
-* [FOCIL Test Cases for the CL](https://github.com/ethereum/consensus-specs/blob/master/tests/checklists/eip7805.md)
-* [FOCIL Test Cases for the EL](https://github.com/ethereum/execution-specs/pull/1709)
+### Consensus Layer
+
+TBD
+
+### Execution Layer
+
+* [EEST](https://github.com/ethereum/execution-specs/pull/2643)
+* [Hive](https://github.com/felix314159/hive/pull/3)
 
 ## How to Implement FOCIL
 
