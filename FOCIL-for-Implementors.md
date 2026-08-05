@@ -47,6 +47,8 @@ TBD
 
 ## Breakouts
 
+* [#39 - August 4th, 2026](https://github.com/ethereum/pm/issues/2179)
+* [#38 - July 21th, 2026](https://github.com/ethereum/pm/issues/2146)
 * [#37 - June 30th, 2026](https://github.com/ethereum/pm/issues/2142)
 * [#36 - June 16th, 2026](https://github.com/ethereum/pm/issues/2121)
 * [#35 - June 2nd, 2026](https://github.com/ethereum/pm/issues/2098)
